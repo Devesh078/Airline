@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Airplane floating animation */
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+
+/* Flight path animation */
+
+.flight-path {
+  position: absolute;
+  top: 60%;
+  left: -100px;
+  font-size: 40px;
+  color: white;
+  animation: fly 12s linear infinite;
+}
+
+@keyframes fly {
+  0% {
+    transform: translateX(0) translateY(0) rotate(10deg);
+  }
+
+  50% {
+    transform: translateX(600px) translateY(-120px) rotate(20deg);
+  }
+
+  100% {
+    transform: translateX(1200px) translateY(0) rotate(10deg);
+  }
+}
+
+.trail {
+  position: absolute;
+  top: 65%;
+  left: 0;
+  width: 100%;
+  border-top: 2px dashed rgba(255,255,255,0.3);
+}
